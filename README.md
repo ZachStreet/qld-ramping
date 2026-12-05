@@ -121,6 +121,8 @@ python src/analysis.py        # every number in this README -> results/key_numbe
 python src/make_figures.py    # -> figures/
 ```
 
+`requirements.txt` pins every package (direct and transitive) used with Python 3.13. With those versions the CSVs and `key_numbers.json` rebuild byte-identical. The figures rebuild pixel-identical; the PNG bytes can still differ on another platform, because PNG compression depends on the zlib build that Pillow links against.
+
 ## Repository
 
 ```
