@@ -89,6 +89,8 @@ for area in ["Gold Coast University", "Robina"]:
 g = hq[hq.area == "Gold Coast University"].set_index("quarter")
 R["gcuh_amb_arrivals_2025Q3"] = round(g.loc["2025-09", "amb_arrivals"])
 R["gcuh_amb_arrivals_2025Q4"] = round(g.loc["2025-12", "amb_arrivals"])
+R["gcuh_amb_arrivals_2025Q2"] = round(g.loc["2025-06", "amb_arrivals"])
+R["gcuh_amb_arrivals_2026Q2"] = round(g.loc["2026-06", "amb_arrivals"])
 R["gcuh_admit4h_by_quarter"] = {q: round(g.loc[q, "admit_within_4h_pct"], 1) for q in ["2025-09", "2025-12", "2026-03", "2026-06"]}
 
 # 5b. Ipswich around the opening of Mater Hospital Springfield (late May 2026) ---------------------
