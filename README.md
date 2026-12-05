@@ -13,14 +13,14 @@ So which is it? I joined monthly ambulance off-stretcher data for the 26 hospita
 
 ## Key numbers: June 2025 quarter vs June 2026 quarter, 26 major EDs combined
 
-| | Jun 2025 | Jun 2026 | Change |
-|---|---|---|---|
-| Ambulance patients waiting >30 min (ramping) | 42.6% | 35.4% | −7.2 pts ✅ |
-| Patients leaving the ED within 4 hours | 49.7% | 47.1% | −2.6 pts ❌ |
-| Admitted patients getting a bed within 4 hours | 30.4% | 28.5% | −1.9 pts ❌ |
-| Average minutes past 30, per delayed ambulance | 29.0 | 33.5 | +4.5 min ❌ |
-| Ambulance arrivals | | | +4.1% |
-| ED attendances | | | −0.6% |
+| | Jun 2025 | Jun 2026 | Change | Direction |
+|---|---|---|---|---|
+| Ambulance patients waiting >30 min (ramping) | 42.6% | 35.4% | −7.2 pts | Better |
+| Patients leaving the ED within 4 hours | 49.7% | 47.1% | −2.6 pts | Worse |
+| Admitted patients getting a bed within 4 hours | 30.4% | 28.5% | −1.9 pts | Worse |
+| Average minutes past 30, per delayed ambulance | 29.0 | 33.5 | +4.5 min | Worse |
+| Ambulance arrivals | | | +4.1% | |
+| ED attendances | | | −0.6% | |
 
 In patient numbers: about **8,600 fewer** ambulance patients waited more than 30 minutes, while about **10,100 more** patients spent more than 4 hours in the ED, and about **4,000 more** admitted patients waited more than 4 hours for a bed. These are not necessarily the same patients; the numbers show where the waiting grew and shrank.
 
@@ -53,13 +53,13 @@ So "the queue moved inside" is too strong as a general claim, and some of the la
 
 ### 3. The two biggest single-hospital falls have specific local explanations
 
-**Gold Coast.** The two biggest ramping falls were at Gold Coast University Hospital (49.0% → 20.1%) and Robina (48.1% → 11.6%). Most of the drop happened in one quarter, between September and December 2025. Their ED 4-hour rates barely moved: Gold Coast University 39.7% → 39.5%, Robina 53.4% → 55.0% (September 2025 to June 2026). At Gold Coast University, the share of admitted patients getting a bed within 4 hours stayed around 18–20%. Meanwhile its ambulance arrivals *rose* 16% (from about 8,800 to 10,200 a quarter).
+**Gold Coast.** The two biggest ramping falls were at Gold Coast University Hospital (49.0% → 20.1%) and Robina (48.1% → 11.6%). Most of the drop happened in one quarter, between September and December 2025. Their ED 4-hour rates barely moved: Gold Coast University 39.7% → 39.5%, Robina 53.4% → 55.0% (September 2025 to June 2026). At Gold Coast University, the share of admitted patients getting a bed within 4 hours stayed around 18–20%. Meanwhile its ambulance arrivals *rose*: about 10,400 in the June 2026 quarter, up 15% on the June 2025 quarter (about 9,100). That's partly a recovery, because arrivals had dipped through 2025 from about 10,000 a quarter in 2023–24.
 
-The timing lines up with a capacity change: a 70-bed sub-acute expansion opened at Gold Coast University Hospital on 10 September 2025 ([timeline](docs/context_timeline.md)). An ED triage and ambulance offload upgrade had already finished in June 2025, and ramping didn't move after that. But if the new beds had eased the hospital's congestion, bed access and the 4-hour rate should have improved too, and they didn't. More ambulances, faster handover and unchanged ED flow is more consistent with a change in how ambulance patients are received, or where they're sent, than with a less crowded hospital. This data can't confirm which.
+The timing lines up with a capacity change: a 70-bed sub-acute expansion at Gold Coast University Hospital was announced on 10 September 2025 and opened in stages from late that month, with the last 24-bed unit due in early 2026 ([timeline](docs/context_timeline.md)). An ED triage and ambulance offload upgrade had already finished in June 2025, and ramping didn't move after that. But if the new beds had eased the hospital's congestion, bed access and the 4-hour rate should have improved too, and they didn't. More ambulances, faster handover and unchanged ED flow is more consistent with a change in how ambulance patients are received, or where they're sent, than with a less crowded hospital. This data can't confirm which.
 
 ![Gold Coast](figures/fig3_gold_coast.png)
 
-**Ipswich** had the third-biggest fall (−17.9 points). Mater Hospital Springfield, a new 186-bed public hospital with an ED in Ipswich's catchment, opened in late May 2026. In June 2026 Ipswich's ambulance arrivals fell 16% (from about 3,200 to 2,700 a month) and the share offloaded within 30 minutes jumped from 50% to 65%, and both have stayed there since. Ipswich had been improving since February, but part of its June-quarter result reflects ambulances going somewhere else.
+**Ipswich** had the third-biggest fall (−17.9 points). Mater Hospital Springfield, a new 186-bed public hospital with an ED in Ipswich's catchment, opened on 20 May 2026, and its ED opened on 25 May. In June 2026 Ipswich's ambulance arrivals fell 16% (from about 3,200 to 2,700 a month) and the share offloaded within 30 minutes jumped from 50% to 65%, and both have stayed there since. Ipswich had been improving since February, but part of its June-quarter result reflects ambulances going somewhere else.
 
 ### 4. Fewer delays, but longer ones
 
@@ -71,7 +71,7 @@ Queensland Health also publishes "lost minutes per ambulance": minutes past the 
 
 My reconstructed figures match Queensland Health's published numbers: 35.4% for the June 2026 quarter (release: 35.5%), and an exact match for all eight hospital rates quoted in the release (Gympie, Nambour, Queensland Children's, Redcliffe, Rockhampton, RBWH, Gold Coast University, Robina).
 
-The "44.8% in the same period last year" doesn't match the June 2025 quarter, which is 42.6% in this data. It does match the **month** of June 2025 (44.7%; the 0.1 gap is rounding in how arrivals are reconstructed). The release's Gold Coast claim works the same way: ramping "plunged 32.7 percentage points to 16.7 per cent in June" matches June 2025 (49.4%) to June 2026 (16.7%) as single months. Comparing a quarter with a single month inflates the year-on-year fall from 7.2 to 9.3 points. I can't be sure that's how 44.8% was calculated, but it's the only period in this data that produces it.
+The "44.8% in the same period last year" doesn't match the June 2025 quarter, which is 42.6% in this data. It does match the **month** of June 2025 (44.7%; the 0.1 gap is rounding in how arrivals are reconstructed). The release's Gold Coast claim works the same way: ramping "plunged 32.7 percentage points to 16.7 per cent in June" matches June 2025 (49.4%) to June 2026 (16.7%) as single months. Comparing a quarter with a single month inflates the year-on-year fall from 7.2 to 9.3 points. I can't be sure that's how 44.8% was calculated, but it's the only month or quarter of 2025 in this data that produces it. (A few earlier periods also come out near 44.7%, such as the June 2023 quarter, but none of them is "the same period last year".)
 
 ## What else was going on
 
@@ -120,6 +120,8 @@ python src/build_dataset.py   # joins POST to ED -> data/processed/
 python src/analysis.py        # every number in this README -> results/key_numbers.json
 python src/make_figures.py    # -> figures/
 ```
+
+`requirements.txt` pins every package (direct and transitive) used with Python 3.13. With those versions the CSVs and `key_numbers.json` rebuild byte-identical. The figures rebuild pixel-identical; the PNG bytes can still differ on another platform, because PNG compression depends on the zlib build that Pillow links against.
 
 ## Repository
 

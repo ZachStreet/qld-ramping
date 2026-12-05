@@ -18,7 +18,7 @@ Compiled 5 December 2026. Sources are listed under each entry.
 **Implications:**
 
 1. **The September 2025 quarter is unusual.** It combined a record flu season with statewide nurses' industrial action. Part of the large fall into December 2025 is a recovery from that spike. That's another reason to compare like-for-like June quarters, which this analysis does, and not the December "biggest drop in a decade".
-2. **Gold Coast's step change follows a capacity increase.** The 70-bed sub-acute expansion at Gold Coast University Hospital opened in September 2025, the quarter before ramping halved. The ED triage and ambulance offload upgrade came earlier (June 2025), and ramping didn't fall after that. Sub-acute beds free up acute beds, so the timing fits a capacity explanation better than a handover-process one. But the ED 4-hour rate and bed access at Gold Coast barely moved, so the mechanism is still unclear. The README wording should be softened accordingly.
+2. **Gold Coast's step change follows a capacity increase.** The 70-bed sub-acute expansion at Gold Coast University Hospital began opening in September 2025, the quarter before ramping halved. The ED triage and ambulance offload upgrade came earlier (June 2025), and ramping didn't fall after that. Sub-acute beds free up acute beds, so the timing could fit a capacity explanation. But the ED 4-hour rate and bed access at Gold Coast barely moved, which a less congested hospital should have shown, so the mechanism is still unclear (see the README).
 3. **Ipswich has a confounder.** Mater Hospital Springfield, a new 186-bed public hospital with an ED in Ipswich's catchment, opened in May 2026. Ambulances could be diverted there, lowering Ipswich's ramping without Ipswich itself flowing better. Ipswich had the third-biggest ramping fall (−17.9 points).
 4. **Bed block got worse throughout.** Patients stranded in hospital waiting for aged care or NDIS support rose to a record ~1,400 (about 10.7% of beds in February 2026). That supports the finding that ED flow and bed access kept declining while ramping improved.
 5. **The 24-hour directive changed incentives from July 2025.** Hospitals now face funding penalties for ED stays over 24 hours. That targets the longest stays, not the 4-hour measure, but it shows hospital attention shifting toward particular metrics during the study period.
@@ -104,8 +104,9 @@ Compiled 5 December 2026. Sources are listed under each entry.
 - https://www.health.qld.gov.au/newsroom/doh-media-releases/queensland-respiratory-infection-update-3-october-2025
 - https://www.health.qld.gov.au/newsroom/doh-media-releases/queensland-respiratory-infection-update5
 
-**10 September 2025: 70-bed sub-acute expansion opens at Gold Coast University Hospital.** $76.9 million, with geriatric, complex management and acute cognitive units. **This is the quarter before Gold Coast ramping halved.**
+**September 2025: 70-bed sub-acute expansion (H Block) opens at Gold Coast University Hospital.** $76.9 million, with geriatric, complex management and acute cognitive units. Announced on 10 September as opening "later this month", in stages; the final standalone 24-bed unit was due in early 2026. **This is the quarter before Gold Coast ramping halved.**
 - https://statements.qld.gov.au/statements/103494
+- https://www.goldcoast.health.qld.gov.au/about-us/news/h-block-welcomes-first-patients
 
 **11 September 2025: Seven new or expanded transit lounges announced.** Cairns, Gladstone, Mackay, Logan, Redland, Townsville and Ipswich, all to open by the end of 2026.
 - https://statements.qld.gov.au/statements/103516
@@ -139,7 +140,7 @@ Compiled 5 December 2026. Sources are listed under each entry.
 **February 2026: 1,425 stranded patients, 10.7% of all beds.**
 - https://documents.parliament.qld.gov.au/tableOffice/questionsAnswers/2026/311-2026.pdf
 
-**20 May 2026: Mater Hospital Springfield officially opens.** A 186-bed public hospital with an ED, in the West Moreton (Ipswich) region. **Possible confounder for Ipswich.**
+**20 May 2026: Mater Hospital Springfield officially opens.** A 186-bed public hospital in the West Moreton (Ipswich) region. Its ED and paediatric unit opened on 25 May. **Possible confounder for Ipswich.**
 - https://statements.qld.gov.au/statements/105111
 
 **14 August 2026: "Six-year low" release.** 35.5% ramping in the June 2026 quarter (see the README for the 44.8% comparison).

@@ -18,7 +18,7 @@ Monthly Patient Off-Stretcher Time (POST) and lost minutes per ambulance for Que
 
 - The arrival-weighted top-26 POST for Apr, May and Jun 2026 (65.6%, 64.6%, 63.5%) matches the site's own top-26 series (65.5%, 64.5%, 63.5%) to within 0.1.
 - The quarter's ramping rate works out at 35.4%, against 35.5% in the Queensland Health media release "Ambulance ramping down to six-year low".
-- The same calculation for Apr–Jun 2025 gives 42.6%, but that release quotes 44.8%. **Not yet explained.** Possible causes: the 2025 figures were revised after first publication, or the release used a different measure.
+- The same calculation for Apr–Jun 2025 gives 42.6%, but that release quotes 44.8% for "the same period last year". **Explained:** 44.8% matches the single month of June 2025 (44.75% here, shown as 44.7%; the gap is rounding in the reconstructed arrivals), not the quarter. The release's Gold Coast claim ("plunged 32.7 percentage points to 16.7 per cent in June") works the same way: Gold Coast University and Robina combined go from 49.4% in June 2025 to 16.7% in June 2026 as single months. See "Checking the media release" in the main README.
 - Mount Isa is at or near 100% with 0 lost minutes in many months. That's plausible for a small hospital, not an error.
 
 ## ed_quarterly_all_triage_2023-03_to_2026-06.csv
