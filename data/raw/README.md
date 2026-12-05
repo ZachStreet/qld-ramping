@@ -21,6 +21,14 @@ Monthly Patient Off-Stretcher Time (POST) and lost minutes per ambulance for Que
 - The same calculation for Apr–Jun 2025 gives 42.6%, but that release quotes 44.8%. **Not yet explained.** Possible causes: the 2025 figures were revised after first publication, or the release used a different measure.
 - Mount Isa is at or near 100% with 0 lost minutes in many months. That's plausible for a small hospital, not an error.
 
+## ed_quarterly_all_triage_2023-03_to_2026-06.csv
+
+Quarterly ED performance (all triage categories) for the 26 hospitals plus the statewide total (code 99999), March 2023 to June 2026. That's 378 rows, 27 per quarter.
+
+- **Source:** Queensland Health, [Emergency departments – quarterly data](https://www.data.qld.gov.au/dataset/emergency-departments-quarterly-data), the 14 CSV files from Mar 2023 to Jun 2026 (pulled 5 Dec 2026; Sep 2026 not yet published).
+- **Extraction:** from each file, the rows with triage = ALL for the 27 codes, keeping attendances, % seen on time, median wait, % admitted, % admitted within 4 hours, and % of ED stays within 4 hours. Codes were read as integers because some files zero-pad them ("00011").
+- **Checks:** column sums matched the source files exactly. The 286 hospital-quarters that overlap with the earlier ED project (Mar 2023 – Sep 2025) are identical on every column compared.
+
 ## ed_major_eds_from_qld-ed-performance.csv
 
 Quarterly ED performance for the same 26 hospitals, Dec 2020 to Sep 2025, from the qld-ed-performance project (`data/processed/major_eds.csv`).
