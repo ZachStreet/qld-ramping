@@ -97,4 +97,32 @@ ax1.set_title("Fewer ambulances delayed, but each delay is getting longer again"
 fig.text(0.01, 0.01, "Overrun = lost minutes per ambulance ÷ share delayed. Lost minutes are a Queensland Health "
          "operational measure, not a formal KPI.", fontsize=8.5, color="#5a6170")
 fig.tight_layout(rect=(0, 0.04, 1, 1)); fig.savefig("figures/fig4_delay_depth.png", dpi=160)
+# Figure 5: monthly ramping with context events -------------------------------------------------
+mm = pd.read_csv("data/raw/post_by_hospital_monthly_2023-2026.csv")
+mm = mm.pivot_table(index=["area", "year", "month"], columns="metric", values="value").reset_index()
+mm["arr"] = mm.n30 / (mm.pct30 / 100)
+mm["date"] = pd.to_datetime(mm.year.astype(str) + "-" + mm.month + "-01", format="%Y-%b-%d")
+mon = mm.groupby("date").apply(lambda x: 100 - x.n30.sum() / x.arr.sum() * 100, include_groups=False)
+
+fig, ax = plt.subplots(figsize=(11, 5.2))
+spans = [("2025-06-05", "2025-08-29", "#e8eef6", "Nurses' industrial action"),
+         ("2025-07-01", "2025-08-31", "#fbe3e4", "Record flu peak")]
+ax.axvspan(pd.Timestamp(spans[0][0]), pd.Timestamp(spans[0][1]), color=spans[0][2], zorder=0, label=spans[0][3])
+ax.axvspan(pd.Timestamp(spans[1][0]), pd.Timestamp(spans[1][1]), ymin=0, ymax=0.18, color="#f3b7bb", zorder=1, label=spans[1][3])
+ax.plot(mon.index, mon.values, color=RED, lw=2.2, marker="o", ms=3, zorder=3)
+events = [("2023-06-15", "Putting Patients\nFirst plan"), ("2023-08-03", "Satellite\nhospitals open"),
+          ("2023-11-17", "Ipswich\nramp death"), ("2024-10-26", "Change of\ngovernment"),
+          ("2025-03-07", "Cyclone\nAlfred"), ("2025-07-01", "24-hour ED\ndirective"),
+          ("2025-09-10", "GCUH +70\nsub-acute beds"), ("2025-11-15", "Gladstone transit\nlounge"),
+          ("2026-05-20", "Mater\nSpringfield")]
+for i, (d, lab) in enumerate(events):
+    t = pd.Timestamp(d); y = 52.5 if i % 2 == 0 else 49.0
+    ax.axvline(t, color=INK, ls=":", lw=0.9, alpha=.55, zorder=2)
+    ax.text(t, y, lab, ha="center", va="bottom", fontsize=8, color=INK,
+            bbox=dict(boxstyle="round,pad=0.2", fc="white", ec="none", alpha=.9))
+ax.set_ylim(30, 57); ax.set_ylabel("Ramping, % (26 major EDs, monthly)")
+ax.set_title("Ramping by month, with what else was happening", loc="left")
+ax.legend(frameon=False, loc="lower left", fontsize=9); ax.grid(axis="y", color="#dfe2e7"); quarter_axis(ax)
+fig.text(0.01, 0.01, "Sources for events: docs/context_timeline.md", fontsize=8.5, color="#5a6170")
+fig.tight_layout(rect=(0, 0.03, 1, 1)); fig.savefig("figures/fig5_timeline.png", dpi=160)
 print("figures written")

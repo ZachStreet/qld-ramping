@@ -86,6 +86,17 @@ for area in ["Gold Coast University", "Robina"]:
     R[f"gc_{area}"] = {q: {"ramping": round(g.loc[q, "ramping_pct"], 1), "stay4h": round(g.loc[q, "stay_within_4h_pct"], 1)}
                        for q in ["2025-06", "2025-09", "2025-12", "2026-06"]}
 
+g = hq[hq.area == "Gold Coast University"].set_index("quarter")
+R["gcuh_amb_arrivals_2025Q3"] = round(g.loc["2025-09", "amb_arrivals"])
+R["gcuh_amb_arrivals_2025Q4"] = round(g.loc["2025-12", "amb_arrivals"])
+R["gcuh_admit4h_by_quarter"] = {q: round(g.loc[q, "admit_within_4h_pct"], 1) for q in ["2025-09", "2025-12", "2026-03", "2026-06"]}
+
+# 5b. Ipswich around the opening of Mater Hospital Springfield (late May 2026) ---------------------
+ip = monthly[monthly.area == "Ipswich"].pivot_table(index=["year", "month"], columns="metric", values="value")
+ip["arr"] = ip.n30 / (ip.pct30 / 100)
+R["ipswich_monthly_2026"] = {m: {"post_pct": ip.loc[(2026, m), "pct30"], "amb_arrivals": round(ip.loc[(2026, m), "arr"])}
+                             for m in ["Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep"]}
+
 # 6. The 44.8% in the media release -------------------------------------------------------------
 w = monthly.pivot_table(index=["area", "year", "month"], columns="metric", values="value").reset_index()
 w["arr"] = w.n30 / (w.pct30 / 100)

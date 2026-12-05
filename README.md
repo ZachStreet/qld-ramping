@@ -49,13 +49,17 @@ If ambulance patients were simply being moved from the ramp into the ED, the hos
 
 A panel model across all 14 quarters points the same way. With hospital and quarter fixed effects, quarters where a hospital offloaded ambulances faster had slightly *better* ED performance, not worse: +0.09 points on the 4-hour rate per point of POST (95% CI −0.001 to 0.19, p = 0.054) and median waits 0.18 minutes shorter (p = 0.013). That fits ramping and ED crowding being driven by the same thing, hospital occupancy, rather than one being traded for the other.
 
-So "the queue moved inside" is too strong as a general claim. The better summary is that **ramping improved without the hospital-flow improvement that would normally drive it.**
+So "the queue moved inside" is too strong as a general claim, and some of the largest single-hospital falls have local explanations (see below). The better summary is that **ramping improved without the hospital-flow improvement that would normally drive it.**
 
-### 3. Gold Coast is the clearest example of faster handover alone
+### 3. The two biggest single-hospital falls have specific local explanations
 
-The two biggest ramping falls were at Gold Coast University Hospital (49.0% → 20.1%) and Robina (48.1% → 11.6%). Most of the drop happened in one quarter, between September and December 2025. Their ED 4-hour rates barely moved: Gold Coast University 39.7% → 39.5%, Robina 53.4% → 55.0% (September 2025 to June 2026). A step change that size, in one quarter, with no change in ED flow, looks like a change in how ambulance patients are received rather than a change in capacity. This data can't say what the change was.
+**Gold Coast.** The two biggest ramping falls were at Gold Coast University Hospital (49.0% → 20.1%) and Robina (48.1% → 11.6%). Most of the drop happened in one quarter, between September and December 2025. Their ED 4-hour rates barely moved: Gold Coast University 39.7% → 39.5%, Robina 53.4% → 55.0% (September 2025 to June 2026). At Gold Coast University, the share of admitted patients getting a bed within 4 hours stayed around 18–20%. Meanwhile its ambulance arrivals *rose* 16% (from about 8,800 to 10,200 a quarter).
+
+The timing lines up with a capacity change: a 70-bed sub-acute expansion opened at Gold Coast University Hospital on 10 September 2025 ([timeline](docs/context_timeline.md)). An ED triage and ambulance offload upgrade had already finished in June 2025, and ramping didn't move after that. But if the new beds had eased the hospital's congestion, bed access and the 4-hour rate should have improved too, and they didn't. More ambulances, faster handover and unchanged ED flow is more consistent with a change in how ambulance patients are received, or where they're sent, than with a less crowded hospital. This data can't confirm which.
 
 ![Gold Coast](figures/fig3_gold_coast.png)
+
+**Ipswich** had the third-biggest fall (−17.9 points). Mater Hospital Springfield, a new 186-bed public hospital with an ED in Ipswich's catchment, opened in late May 2026. In June 2026 Ipswich's ambulance arrivals fell 16% (from about 3,200 to 2,700 a month) and the share offloaded within 30 minutes jumped from 50% to 65%, and both have stayed there since. Ipswich had been improving since February, but part of its June-quarter result reflects ambulances going somewhere else.
 
 ### 4. Fewer delays, but longer ones
 
@@ -69,10 +73,21 @@ My reconstructed figures match Queensland Health's published numbers: 35.4% for 
 
 The "44.8% in the same period last year" doesn't match the June 2025 quarter, which is 42.6% in this data. It does match the **month** of June 2025 (44.7%; the 0.1 gap is rounding in how arrivals are reconstructed). The release's Gold Coast claim works the same way: ramping "plunged 32.7 percentage points to 16.7 per cent in June" matches June 2025 (49.4%) to June 2026 (16.7%) as single months. Comparing a quarter with a single month inflates the year-on-year fall from 7.2 to 9.3 points. I can't be sure that's how 44.8% was calculated, but it's the only period in this data that produces it.
 
+## What else was going on
+
+I checked Queensland news, government statements, Hansard and union sources for everything over the study period that could affect these numbers: policy changes, new beds and transit lounges, industrial action, disease seasons, disasters and incidents. The full list with sources is in **[docs/context_timeline.md](docs/context_timeline.md)**. The main points:
+
+- **The September 2025 quarter is a spike.** It combined Queensland's record flu season (peak July–August) with the first statewide nurses' and midwives' industrial action in about 20 years (5 June – 29 August). The government blamed the industrial action for the record July figure. Part of the large fall into December 2025, which the government called the "biggest single drop in a decade", is a recovery from that spike, which is why this analysis compares June quarters.
+- **Bed block worsened throughout.** Patients medically ready to leave but waiting for aged care or NDIS support rose to about 1,400, around a tenth of all public hospital beds. That matches ED flow and bed access getting worse while ramping improved.
+- **New incentives from July 2025.** The 24-hour ED directive withholds funding for ED stays over 24 hours. It targets the longest stays rather than the 4-hour measure, but it's a reminder that what's measured and penalised shapes what hospitals prioritise.
+- **New capacity was mostly small or late.** Transit lounges opened from November 2025 (Gladstone) through to after the study period (Ipswich, November 2026). Most Hospital Rescue Plan beds arrive after 2026.
+
+![Timeline](figures/fig5_timeline.png)
+
 ## What this can't tell us
 
 - **This is aggregate data.** It shows hospital-level rates, not individual patients, so it can't show whether a specific patient taken off the stretcher sooner then waited longer in a corridor.
-- **Correlation, not cause.** The panel model controls for fixed hospital differences and statewide shocks, but not for things that changed within one hospital, like a new transit lounge opening.
+- **Correlation, not cause.** The panel model controls for fixed hospital differences and statewide shocks, but not for things that changed within one hospital, like a new transit lounge opening or a new hospital nearby taking ambulances (see Ipswich).
 - **Ambulance arrivals are reconstructed** as patients offloaded within 30 minutes ÷ the POST rate. Because POST is rounded to one decimal place, they're accurate to about ±0.1%.
 - **Lost minutes is an operational measure,** not a formal performance indicator.
 - **The ED data ends in June 2026.** Ramping data for the September 2026 quarter is included (40.9%, still below September 2025's 45.4%), but there's no ED data to compare it with yet.

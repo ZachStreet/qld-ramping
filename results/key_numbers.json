@@ -101,6 +101,44 @@
       "stay4h": 55.0
     }
   },
+  "gcuh_amb_arrivals_2025Q3": 8808,
+  "gcuh_amb_arrivals_2025Q4": 10191,
+  "gcuh_admit4h_by_quarter": {
+    "2025-09": 17.9,
+    "2025-12": 19.7,
+    "2026-03": 19.2,
+    "2026-06": 19.0
+  },
+  "ipswich_monthly_2026": {
+    "Mar": {
+      "post_pct": 44.7,
+      "amb_arrivals": 3367
+    },
+    "Apr": {
+      "post_pct": 44.6,
+      "amb_arrivals": 3312
+    },
+    "May": {
+      "post_pct": 49.8,
+      "amb_arrivals": 3219
+    },
+    "Jun": {
+      "post_pct": 65.3,
+      "amb_arrivals": 2718
+    },
+    "Jul": {
+      "post_pct": 68.1,
+      "amb_arrivals": 2721
+    },
+    "Aug": {
+      "post_pct": 65.5,
+      "amb_arrivals": 2870
+    },
+    "Sep": {
+      "post_pct": 63.7,
+      "amb_arrivals": 2786
+    }
+  },
   "release_check": {
     "release_2026Q2": 35.5,
     "release_same_period_last_year": 44.8,
