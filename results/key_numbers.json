@@ -1,0 +1,114 @@
+{
+  "top26_ramping_pct_2025Q2": 42.6,
+  "top26_ramping_pct_2026Q2": 35.4,
+  "top26_stay_within_4h_pct_2025Q2": 49.7,
+  "top26_stay_within_4h_pct_2026Q2": 47.1,
+  "top26_admit_within_4h_pct_2025Q2": 30.4,
+  "top26_admit_within_4h_pct_2026Q2": 28.5,
+  "top26_lost_min_per_amb_2025Q2": 12.4,
+  "top26_lost_min_per_amb_2026Q2": 11.9,
+  "top26_median_wait_min_wtd_2025Q2": 16.2,
+  "top26_median_wait_min_wtd_2026Q2": 15.6,
+  "top26_admitted_pct_2025Q2": 34.1,
+  "top26_admitted_pct_2026Q2": 34.6,
+  "top26_amb_arrivals_change_pct": 4.1,
+  "top26_attendances_change_pct": -0.6,
+  "top26_ramping_pct_2023Q1": 42.5,
+  "top26_stay_within_4h_pct_2023Q1": 54.5,
+  "top26_admit_within_4h_pct_2023Q1": 35.6,
+  "top26_ramping_pct_2026Q3": 40.9,
+  "top26_ramping_pct_2025Q3": 45.4,
+  "overrun_per_delayed_2025Q2": 29.0,
+  "overrun_per_delayed_2026Q2": 33.5,
+  "overrun_per_delayed_2023Q1": 39.2,
+  "overrun_per_delayed_2026Q3": 38.9,
+  "amb_waited_over_30_2025Q2": 64218,
+  "amb_waited_over_30_2026Q2": 55583,
+  "amb_waited_over_30_change": -8635,
+  "ed_stays_over_4h_2025Q2": 226894,
+  "ed_stays_over_4h_2026Q2": 236975,
+  "ed_stays_over_4h_change": 10080,
+  "admitted_waited_over_4h_2025Q2": 106901,
+  "admitted_waited_over_4h_2026Q2": 110878,
+  "admitted_waited_over_4h_change": 3977,
+  "hospitals_ramping_fell": 17,
+  "hospitals_stay4h_fell": 19,
+  "hospitals_ramping_fell_and_stay4h_fell": 11,
+  "hospitals_ramping_rose_and_stay4h_fell": 8,
+  "hospitals_ramping_rose": 9,
+  "corr_change_ramping_vs_stay4h": 0.06,
+  "corr_change_ramping_vs_admit4h": 0.03,
+  "panel_stay_within_4h_pct": {
+    "coef_per_1pt_post": 0.094,
+    "ci95": [
+      -0.001,
+      0.189
+    ],
+    "p": 0.054,
+    "n": 364
+  },
+  "panel_admit_within_4h_pct": {
+    "coef_per_1pt_post": 0.141,
+    "ci95": [
+      -0.012,
+      0.293
+    ],
+    "p": 0.07,
+    "n": 364
+  },
+  "panel_median_wait_min": {
+    "coef_per_1pt_post": -0.183,
+    "ci95": [
+      -0.327,
+      -0.038
+    ],
+    "p": 0.013,
+    "n": 364
+  },
+  "gc_Gold Coast University": {
+    "2025-06": {
+      "ramping": 49.0,
+      "stay4h": 42.1
+    },
+    "2025-09": {
+      "ramping": 49.3,
+      "stay4h": 39.7
+    },
+    "2025-12": {
+      "ramping": 28.3,
+      "stay4h": 40.5
+    },
+    "2026-06": {
+      "ramping": 20.1,
+      "stay4h": 39.5
+    }
+  },
+  "gc_Robina": {
+    "2025-06": {
+      "ramping": 48.1,
+      "stay4h": 58.1
+    },
+    "2025-09": {
+      "ramping": 47.8,
+      "stay4h": 53.4
+    },
+    "2025-12": {
+      "ramping": 25.8,
+      "stay4h": 54.8
+    },
+    "2026-06": {
+      "ramping": 11.6,
+      "stay4h": 55.0
+    }
+  },
+  "release_check": {
+    "release_2026Q2": 35.5,
+    "release_same_period_last_year": 44.8,
+    "ours_2026Q2": 35.4,
+    "ours_2025Q2": 42.6,
+    "ours_June2025_month": 44.7,
+    "ours_June2026_month": 36.5,
+    "gc_June2025_month": 49.4,
+    "gc_June2026_month": 16.7
+  }
+}
